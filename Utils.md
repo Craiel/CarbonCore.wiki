@@ -38,7 +38,7 @@ This collection is not thread-safe but access is very fast. There are several un
 
 ### Classes
 
-`ExtendedDictionary<T, TN>`
+`ExtendedDictionary<T, TN>`<br/>
 `IExtendedDictionary<T, TN>`
 
 ### Description
