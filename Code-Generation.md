@@ -36,5 +36,6 @@ The general use of the class is the same for either a static resource class or a
 
 [Static.Resources.tt](https://github.com/Craiel/CarbonCore/blob/master/Source/Resources/Static.Resources.tt) - Xaml Resource Dictionary<br/>
 [Static.tt](https://github.com/Craiel/CarbonCore/blob/master/Source/Resources/Static.tt) - Static Uri class
-## References
+
+# References
 * [Code Generation and T4 Text Templates](https://msdn.microsoft.com/en-us/library/bb126445.aspx)
